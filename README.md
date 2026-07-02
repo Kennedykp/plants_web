@@ -54,15 +54,6 @@ http://localhost:3000
 
 ![Homepage](public/assets/verdant-concept.png)
 
-## What I Learned
-
-This project helped me get more comfortable with:
-
-- Building with the Next.js App Router
-- Structuring reusable React components
-- Working with Tailwind CSS
-- Managing a project with Git and GitHub
-- Using AI tools to speed up development while still reviewing and refining the output
 
 ## Future Improvements
 
